@@ -181,3 +181,4 @@ Apakah kalian semua suka sekolah?
 
 https://shop.ajiraya.com/blog/Download-Materi-JFT-Gratis
 https://drive.google.com/file/d/1nQls3pfzveOC5ZaxW3JzMFAbLOGXfoc_/view?usp=drivesdk
+https://drive.google.com/drive/u/0/folders/1486YkMrbRvPHsgpOzQG4Zr02flFESNMw
